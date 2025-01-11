@@ -202,14 +202,14 @@ Sin respuesta
 
 ```
 
-12. Ver los gatos de un propietario
+12. Ver los gatos de un propietario dado el id de un propietario
 
 `GET /propietarios/:id/gatos`
 
 Parámetros URL
-| Parámetro | Tipo   | Requerido | Descripción    |
-|-----------|--------|-----------|----------------|
-| id        | entero | si        | Id del gato    |
+| Parámetro | Tipo   | Requerido | Descripción           |
+|-----------|--------|-----------|-----------------------|
+| id        | entero | si        | Id del propietario    |
 
 Ejemplo de respuesta
 
