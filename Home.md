@@ -211,6 +211,36 @@ Parámetros URL
 |-----------|--------|-----------|----------------|
 | id        | entero | si        | Id del gato    |
 
+Ejemplo de respuesta
+
+```
+[
+  {
+    "id": 4,
+    "nombre": "cremoso",
+    "edad": 4,
+    "raza": "blanca",
+    "propietario": "lila",
+    "id_propietario": 8
+  },
+  {
+    "id": 5,
+    "nombre": "pistacho",
+    "edad": 5,
+    "raza": "amarilla",
+    "propietario": "lila",
+    "id_propietario": 8
+  },
+  {
+    "id": 8,
+    "nombre": "bizcocho",
+    "edad": 1,
+    "raza": "peluche",
+    "propietario": "lila",
+    "id_propietario": 8
+  }
+]
+```
 
 
 
